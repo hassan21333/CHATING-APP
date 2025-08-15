@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CallingApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <!-- Views -->
+        <div id="auth-view">
+            <div class="auth-container">
+                <div class="brand-header">
+                    <h1 class="brand-title">CallingApp</h1>
+                </div>
+
+                <!-- Login Form -->
+                <form id="login-form">
+                    <h2>Login</h2>
+                    <div class="form-group floating-label">
+                        <input type="email" id="login-email" name="login-email" placeholder=" " required>
+                        <label for="login-email">Email</label>
+                    </div>
+                    <div class="form-group floating-label password-group">
+                        <input type="password" id="login-password" name="login-password" required>
+                        <label for="login-password">Password</label>
+                        <button type="button" id="toggle-password-login" class="toggle-password">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-eye"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                        </button>
+                    </div>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                    <div id="login-error" class="error-message"></div>
+                    <button type="submit" class="btn-primary">Login</button>
+                    <p class="form-switch">
+                        Don't have an account? <a href="#" id="show-signup">Sign Up</a>
+                    </p>
+                </form>
+
+                <!-- Signup Form -->
+                <form id="signup-form" class="hidden">
+                    <h2>Sign Up</h2>
+                     <div class="form-group floating-label">
+                        <input type="text" id="signup-name" name="signup-name" required>
+                        <label for="signup-name">Display Name</label>
+                    </div>
+                    <div class="form-group">
+                        <label>Choose your Avatar</label>
+                        <div id="avatar-picker">
+                            <span class="avatar-option">😊</span>
+                            <span class="avatar-option">😎</span>
+                            <span class="avatar-option">🚀</span>
+                            <span class="avatar-option">🎉</span>
+                            <span class="avatar-option">🤖</span>
+                        </div>
+                    </div>
+                    <div class="form-group floating-label">
+                        <input type="email" id="signup-email" name="signup-email" required>
+                        <label for="signup-email">Email</label>
+                    </div>
+                    <div class="form-group floating-label password-group">
+                        <input type="password" id="signup-password" name="signup-password" required>
+                        <label for="signup-password">Password</label>
+                    </div>
+                    <div class="form-group floating-label password-group">
+                        <input type="password" id="signup-confirm-password" name="signup-confirm-password" required>
+                        <label for="signup-confirm-password">Confirm Password</label>
+                    </div>
+                    <div class="form-group terms">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</label>
+                    </div>
+                    <div id="signup-error" class="error-message"></div>
+                    <button type="submit" class="btn-primary">Sign Up</button>
+                    <p class="form-switch">
+                        Already have an account? <a href="#" id="show-login">Log In</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+        <div id="main-view" class="hidden"></div>
+        <div id="chat-view" class="hidden"></div>
+        <div id="video-call-view" class="hidden"></div>
+        <div id="voice-call-view" class="hidden"></div>
+
+        <!-- Modals -->
+        <div id="profile-setup-modal" class="modal hidden"></div>
+        <div id="add-friend-modal" class="modal hidden"></div>
+        <div id="profile-view-modal" class="modal hidden"></div>
+        <div id="incoming-call-modal" class="modal hidden"></div>
+        <div id="status-upload-modal" class="modal hidden"></div>
+        <div id="media-preview-modal" class="modal hidden"></div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="ringtone" loop src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
